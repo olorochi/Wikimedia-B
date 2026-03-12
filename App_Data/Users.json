@@ -1,0 +1,57 @@
+[
+    {
+        "Name": "admin",
+        "Email": "master@app.net",
+        "Password": "MtdRQum+wEETX9SU1HWGZfuZTJmQYR+M+rB7hNyFKLI=onzq9kXcfR83mIqUDqnx9RgY9EA=",
+        "Access": 3,
+        "Blocked": false,
+        "Verified": true,
+        "Notify": false,
+        "Avatar": "/App_Assets/Users/no_avatar.png",
+        "Id": 1
+    },
+    {
+        "Name": "olorochi",
+        "Email": "theotime.perras@gmail.com",
+        "Password": "EXZIecqYXEPmxFS1Fi53+MGL2U4/QguNFkQlKTCXCcc=uXSBVMKE8SdNahqCMMnpOFAoM1c=",
+        "Access": 2,
+        "Blocked": false,
+        "Verified": true,
+        "Notify": true,
+        "Avatar": "/App_Assets/Users/no_avatar.png",
+        "Id": 2
+    },
+    {
+        "Name": "Charlot",
+        "Email": "charlot@yopmail.com",
+        "Password": "WrlJ2Wm2NgzA2bjAfyXIheughlqhxwl1Niuv60gVij8=M54D55bnJyGmTUGOmB1gdr1cjxU=",
+        "Access": 3,
+        "Blocked": false,
+        "Verified": true,
+        "Notify": true,
+        "Avatar": "/App_Assets/Users/no_avatar.png",
+        "Id": 2
+    },
+    {
+        "Name": "Admin",
+        "Email": "master@app.net",
+        "Password": "eYtDxglUW1Eduz4dwotrn3ebo3eEVGQrMkRoupCOMkw=rVDejJGVjHw+uIAwHFC2ayTMx9w=",
+        "Access": 1,
+        "Blocked": false,
+        "Verified": false,
+        "Notify": false,
+        "Avatar": "/App_Assets/Users/no_avatar.png",
+        "Id": 3
+    },
+    {
+        "Name": "user",
+        "Email": "charlot@yopmail.com ",
+        "Password": "pufrNqoVBFLJUHhNURZK/o2O2cwELhrljEqIhqHJQ9A=z7ScRxXZpHGO+o88ng7wmrUKkMg=",
+        "Access": 1,
+        "Blocked": false,
+        "Verified": true,
+        "Notify": true,
+        "Avatar": "/App_Assets/Users/no_avatar.png",
+        "Id": 4
+    }
+]
